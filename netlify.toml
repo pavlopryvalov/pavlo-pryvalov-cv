@@ -37,19 +37,25 @@
     Cache-Control = "public, max-age=3600"
 
 # --------------------------------------------------------------------------
-# Static assets — longer cache. Filenames are not content-hashed, so we use a
-# moderate max-age (1 day) rather than an immutable year-long cache.
+# Scripts & styles — MUST always revalidate. Filenames are not content-hashed,
+# and the JS/CSS are tightly coupled to the shape of data/*.json (e.g. the
+# skills renderer expects a specific cv.json structure) and to each other's
+# class names. With a long max-age, a returning visitor could run STALE cached
+# JS/CSS against a FRESH cv.json (which render.js fetches with cache:'no-cache')
+# — the mismatch throws mid-render and leaves the page blank. Revalidating on
+# every load (cheap 304s via ETag) makes that skew impossible.
 # --------------------------------------------------------------------------
 [[headers]]
   for = "/styles/*"
   [headers.values]
-    Cache-Control = "public, max-age=86400"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
   for = "/scripts/*"
   [headers.values]
-    Cache-Control = "public, max-age=86400"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
+# Media assets aren't coupled to data shape — a moderate day-long cache is fine.
 [[headers]]
   for = "/assets/*"
   [headers.values]
