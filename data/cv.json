@@ -110,44 +110,126 @@
       "links": {}
     }
   ],
-  "skills": [
-    {
-      "title": { "en": "Languages", "uk": "Мови" },
-      "items": ["Swift", "Objective-C", "C / C++", "Metal", "Flutter"]
-    },
-    {
-      "title": { "en": "User Interface", "uk": "Інтерфейс" },
-      "items": ["SwiftUI", "UIKit", "Core Animation", "Lottie"]
-    },
-    {
-      "title": { "en": "Apple Frameworks", "uk": "Apple-фреймворки" },
-      "items": ["AVFoundation", "SceneKit", "ARKit", "Core Data", "Combine", "MapKit", "Core Haptics", "App Clip", "WebKit", "PassKit"]
-    },
-    {
-      "title": { "en": "Third-party", "uk": "Сторонні бібліотеки" },
-      "items": ["RevenueCat", "Superwall", "Firebase", "Amplitude", "Alamofire", "Apollo GraphQL", "Intercom", "Crashlytics"]
-    },
-    {
-      "title": { "en": "Architecture", "uk": "Архітектура" },
-      "items": ["MVVM+C", "Redux", "VIPER"]
-    },
-    {
-      "title": { "en": "Testing & AI tooling", "uk": "Тестування та AI" },
-      "items": ["XCTest", "E2E testing", "XcodeBuildMCP"]
-    },
-    {
-      "title": { "en": "Design", "uk": "Дизайн" },
-      "items": ["Figma", "Illustrator", "After Effects", "Lottie"]
-    },
-    {
-      "title": { "en": "AI instruments", "uk": "AI-інструменти" },
-      "items": ["Cursor", "Claude", "ChatGPT", "GitHub Copilot"]
-    },
-    {
-      "title": { "en": "Workflow & tools", "uk": "Процеси та інструменти" },
-      "items": ["Jira", "Confluence", "Gitflow", "Notion", "Postman", "Slack", "Reveal", "Loco"]
-    }
-  ],
+  "skills": {
+    "blocks": [
+      {
+        "id": "know",
+        "emoji": "🧠",
+        "title": { "en": "What I know", "uk": "Що я знаю" },
+        "tagline": { "en": "Concepts I understand in depth", "uk": "Концепції, які я розумію глибоко" },
+        "groups": [
+          {
+            "label": { "en": "Languages", "uk": "Мови" },
+            "items": [{ "name": "Swift", "icon": "swift" }, "Objective-C", "C / C++", "Metal"]
+          },
+          {
+            "label": { "en": "UI paradigms", "uk": "UI-парадигми" },
+            "items": ["SwiftUI", "UIKit", "Core Animation", "Gestures"]
+          },
+          {
+            "label": { "en": "Concurrency", "uk": "Конкурентність" },
+            "items": ["async / await", "Actors", "Structured Concurrency", "GCD"]
+          },
+          {
+            "label": { "en": "Architecture", "uk": "Архітектура" },
+            "items": ["MVVM+C", "Redux", "VIPER"]
+          },
+          {
+            "label": { "en": "Memory", "uk": "Памʼять" },
+            "items": ["ARC", "Value vs Reference", "Capture lists"]
+          },
+          {
+            "label": { "en": "Graphics & 3D", "uk": "Графіка та 3D" },
+            "items": ["SceneKit", "ARKit", "Voxel rendering"]
+          },
+          {
+            "label": { "en": "Apple platform", "uk": "Платформа Apple" },
+            "items": ["HIG", "StoreKit", "App Clips", "App Store review"]
+          },
+          {
+            "label": { "en": "Design foundations", "uk": "Основи дизайну" },
+            "items": ["Atomic design", "Design-to-code", "Typography", "Motion"]
+          }
+        ]
+      },
+      {
+        "id": "use",
+        "emoji": "🧰",
+        "title": { "en": "What I use", "uk": "Чим я користуюсь" },
+        "tagline": { "en": "Tools & frameworks, day to day", "uk": "Інструменти та фреймворки щодня" },
+        "groups": [
+          {
+            "label": { "en": "UI", "uk": "Інтерфейс" },
+            "items": ["SwiftUI", "UIKit", "Core Animation", "Lottie", "Core Haptics"]
+          },
+          {
+            "label": { "en": "Apple frameworks", "uk": "Apple-фреймворки" },
+            "items": ["AVFoundation", "SceneKit", "ARKit", "Core Data", "Combine", "MapKit", "App Clip", "WebKit", "PassKit"]
+          },
+          {
+            "label": { "en": "Networking & data", "uk": "Мережа та дані" },
+            "items": [{ "name": "Apollo GraphQL", "icon": "apollographql" }, "REST", "Alamofire"]
+          },
+          {
+            "label": { "en": "Growth & analytics", "uk": "Growth та аналітика" },
+            "items": ["RevenueCat", "Superwall", "Amplitude", { "name": "Firebase", "icon": "firebase" }, "Crashlytics", "Intercom"]
+          },
+          {
+            "label": { "en": "Testing & AI", "uk": "Тестування та AI" },
+            "items": ["XCTest", "E2E", "XcodeBuildMCP", "Cursor", { "name": "Claude", "icon": "claude" }, { "name": "ChatGPT", "icon": "openai" }, { "name": "Copilot", "icon": "githubcopilot" }, "MCP"]
+          },
+          {
+            "label": { "en": "Design", "uk": "Дизайн" },
+            "items": [{ "name": "Figma", "icon": "figma" }, { "name": "Illustrator", "icon": "adobeillustrator" }, { "name": "After Effects", "icon": "adobeaftereffects" }]
+          },
+          {
+            "label": { "en": "Process", "uk": "Процеси" },
+            "items": [{ "name": "Jira", "icon": "jira" }, "Confluence", { "name": "Notion", "icon": "notion" }, { "name": "Slack", "icon": "slack" }, "Gitflow", { "name": "Postman", "icon": "postman" }]
+          }
+        ]
+      },
+      {
+        "id": "can",
+        "emoji": "🚀",
+        "title": { "en": "What I can", "uk": "Що я вмію" },
+        "tagline": { "en": "Outcomes I deliver", "uk": "Результати, які я приношу" },
+        "outcomes": [
+          {
+            "emoji": "📈",
+            "text": { "en": "Ship product that moves metrics", "uk": "Постачаю продукт, що рухає метрики" }
+          },
+          {
+            "emoji": "🔀",
+            "text": { "en": "Lead large-scale UIKit → SwiftUI migrations", "uk": "Веду масштабні міграції UIKit → SwiftUI" }
+          },
+          {
+            "emoji": "🎨",
+            "text": { "en": "Own the full design-to-code loop", "uk": "Володію повним циклом design-to-code" }
+          },
+          {
+            "emoji": "🤖",
+            "text": { "en": "Build AI into products", "uk": "Вбудовую AI у продукти" }
+          },
+          {
+            "emoji": "🧪",
+            "text": { "en": "Bring AI-augmented engineering to a team", "uk": "Приношу команді AI-augmented інженерію" }
+          },
+          {
+            "emoji": "🧊",
+            "text": { "en": "Deliver hard craft — 3D, video, AR", "uk": "Роблю складний крафт — 3D, відео, AR" }
+          },
+          {
+            "emoji": "🧩",
+            "text": { "en": "Take solo ownership end-to-end", "uk": "Веду продукт самостійно від і до" }
+          },
+          {
+            "emoji": "🤝",
+            "text": { "en": "Work across AI, R&D & design teams", "uk": "Працюю з AI, R&D та дизайн-командами" }
+          }
+        ]
+      }
+    ]
+  },
   "socials": [
     { "label": "Email", "icon": "email", "url": "mailto:pavlo.pryvalov@gmail.com" },
     { "label": "Phone", "icon": "phone", "url": "tel:+380733713194" },
