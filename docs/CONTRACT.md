@@ -47,7 +47,7 @@ assets/   icons/favicon.svg  og-image.svg  cv-placeholder.pdf
 - Timeline: `.timeline`, `.timeline__item`, `.timeline__dot`, `.timeline__role`, `.timeline__company`, `.timeline__period`, `.timeline__desc`
 - Project filter chips: `.chip`, active state `.chip--active`
 - Project card: `.project-card`, `.project-card__media`, `.project-card__body`, `.project-card__title`, `.project-card__desc`, `.project-card__tags`, `.project-card__tag`, `.project-card__links`, link `.project-card__link`
-- Skills: `.skill-group`, `.skill-group__title`, `.skill-group__list`, `.skill-group__item`
+- Skills (three blocks — "What I know / use / can"): block `.skill-block` (`data-block="know|use|can"`), header `.skill-block__head`, `.skill-block__emoji`, `.skill-block__title`, `.skill-block__tagline`; grouped body `.skill-block__groups` → `.skill-row`, `.skill-row__label`, `.skill-row__list`, pill `.skill-pill` (icon-led `.skill-pill--iconed`, inner `.skill-pill__icon`, `.skill-pill__label`); outcome body `.skill-outcomes` → `.skill-outcome`, `.skill-outcome__emoji`, `.skill-outcome__text`
 - Socials: `.social`
 - Reveal animation hook: `.reveal` (initial hidden) -> `.reveal.is-visible` (animated in). IntersectionObserver adds `is-visible`.
 
