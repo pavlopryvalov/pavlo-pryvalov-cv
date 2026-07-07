@@ -1,0 +1,40 @@
+# ----- macOS / OS cruft -----
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ----- Editors / IDEs -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- Logs -----
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ----- Environment / secrets -----
+.env
+.env.*
+!.env.example
+
+# ----- Node tooling (in case a build/dev tool is added later) -----
+node_modules/
+.npm/
+.cache/
+
+# ----- Local dev / deploy artifacts -----
+.netlify/
+.wrangler/
+dist/
+.tmp/

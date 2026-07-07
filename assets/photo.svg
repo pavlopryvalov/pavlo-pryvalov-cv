@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" width="320" height="400" role="img" aria-label="Photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0082cc"/>
+      <stop offset="1" stop-color="#0a3a52"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#cfe9f7" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="400" fill="url(#bg)"/>
+  <!-- subtle grid texture -->
+  <g stroke="#ffffff" stroke-opacity="0.06">
+    <path d="M0 100H320M0 200H320M0 300H320M80 0V400M160 0V400M240 0V400"/>
+  </g>
+  <!-- head + shoulders silhouette -->
+  <g fill="url(#fig)">
+    <circle cx="160" cy="150" r="58"/>
+    <path d="M160 220c-62 0-104 40-110 96-1 8 5 14 13 14h194c8 0 14-6 13-14-6-56-48-96-110-96z"/>
+  </g>
+  <text x="160" y="372" text-anchor="middle" font-family="Jura, -apple-system, sans-serif" font-size="15" fill="#ffffff" fill-opacity="0.7" letter-spacing="1">YOUR PHOTO</text>
+</svg>

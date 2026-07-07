@@ -1,0 +1,84 @@
+/* ==========================================================================
+   animations.css — Motion: reveals, keyframes, reduced-motion guard
+   --------------------------------------------------------------------------
+   Animates ONLY transform & opacity. IntersectionObserver (animations.js)
+   adds .is-visible. Reduced-motion is honored at the bottom: all transitions
+   and animations are disabled and revealed content is shown immediately.
+   ========================================================================== */
+
+/* ==========================================================================
+   Reveal on scroll
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--dur-slow) var(--ease-out),
+    transform var(--dur-slow) var(--ease-out);
+  will-change: transform, opacity;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- Optional stagger utilities (applied by JS or markup if desired) ---- */
+.reveal--delay-1 { transition-delay: 0.08s; }
+.reveal--delay-2 { transition-delay: 0.16s; }
+.reveal--delay-3 { transition-delay: 0.24s; }
+.reveal--delay-4 { transition-delay: 0.32s; }
+
+/* ==========================================================================
+   Keyframes (transform / opacity only)
+   ========================================================================== */
+
+/* Hero scroll dot — travels down and fades */
+@keyframes scroll-dot {
+  0% { transform: translateY(0); opacity: 0; }
+  30% { opacity: 1; }
+  60% { transform: translateY(12px); opacity: 1; }
+  100% { transform: translateY(16px); opacity: 0; }
+}
+
+/* Device screen shimmer — animated gradient via background-position
+   (compositor-friendly; no layout reflow) */
+@keyframes screen-shimmer {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+/* Badge hover pulse — used by .badge:hover for a tasteful lift accent */
+@keyframes badge-pulse {
+  0% { transform: translateY(-4px) scale(1); }
+  50% { transform: translateY(-4px) scale(1.03); }
+  100% { transform: translateY(-4px) scale(1); }
+}
+
+.badge:hover .badge__icon {
+  animation: badge-pulse 1.2s var(--ease) infinite;
+}
+
+/* ==========================================================================
+   Reduced motion — disable all motion, reveal content immediately
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__scroll-dot,
+  .badge:hover .badge__icon {
+    animation: none !important;
+  }
+}

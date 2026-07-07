@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Pavlo Pryvalov — Senior iOS Engineer",
+    "description": "Senior iOS Engineer with 8 years building production apps in Swift, SwiftUI and UIKit. Design-minded engineering with an AI-augmented workflow."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "theme": "Toggle color theme"
+  },
+  "brand": {
+    "name": "Pavlo Pryvalov"
+  },
+  "nav": {
+    "about": "About",
+    "stack": "Stack",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "book": "Book",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Hi, my name is",
+    "name": "Pavlo Pryvalov",
+    "role": "Senior iOS Engineer",
+    "tagline": "I bridge design and engineering — turning complex Figma prototypes into polished, animation-rich iOS apps, with an AI-augmented workflow.",
+    "cta_contact": "Get in touch",
+    "cta_cv": "Download CV"
+  },
+  "about": {
+    "title": "About me",
+    "p1": "Senior iOS Engineer with 8 years building production apps in Swift, SwiftUI and UIKit. I bridge design and engineering — translating complex Figma prototypes into polished, animation-rich interfaces — and bring an AI-augmented workflow to teams, from integrating AI agents into products to automating end-to-end testing with AI tooling. Strong product sense: my work on Liven's core habit loop reduced early-period churn and improved retention and ROI.",
+    "p2": "Beyond the editor I'm drawn to interesting and difficult problems, on and off the clock — which is probably why I have so many hobbies. I play ukulele and bass, make strange sounds on an FM synth, read scientific papers and psychology books, dig up new music to share with friends, and keep Wednesdays for board games. I welcome critique and believe every problem has at least one more solution than the one you've found. My conviction: if a designer can make something with shapes and text, you can build it in code.",
+    "fact1_label": "Experience",
+    "fact1_value": "8 years",
+    "fact2_label": "SwiftUI",
+    "fact2_value": "~5 years",
+    "fact3_label": "UI / UX design",
+    "fact3_value": "1+ year"
+  },
+  "stack": {
+    "title": "Tech stack",
+    "subtitle": "Languages, frameworks and tools I work with."
+  },
+  "experience": {
+    "title": "Experience"
+  },
+  "projects": {
+    "title": "Projects",
+    "filter_all": "All"
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "book": {
+    "title": "Book a meet",
+    "subtitle": "Have an opportunity or a project to discuss? Grab a slot that works for you — we'll hop on a quick call and I'll get a calendar invite with a Google Meet link.",
+    "cta": "Book a meet",
+    "cta_short": "Book a meet",
+    "note": "15–30 min · Google Meet · pick any open slot"
+  },
+  "contact": {
+    "title": "Let's work together",
+    "subtitle": "Have a role or a product in mind? I'd love to hear about it — drop me a line and I'll get back to you.",
+    "cta": "Say hello"
+  },
+  "footer": {
+    "rights": "© 2026 Pavlo Pryvalov. All rights reserved."
+  }
+}

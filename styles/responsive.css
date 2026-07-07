@@ -1,0 +1,138 @@
+/* ==========================================================================
+   responsive.css — Progressive enhancement via min-width media queries
+   --------------------------------------------------------------------------
+   Mobile-first base styles live in the other files. Here we add complexity
+   as the viewport grows. Breakpoints: 480, 768, 1024, 1280.
+   ========================================================================== */
+
+/* ==========================================================================
+   ≥ 480px — small phones landscape / large phones
+   ========================================================================== */
+@media (min-width: 480px) {
+  .container {
+    padding-inline: var(--space-6);
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stack__grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+}
+
+/* ==========================================================================
+   ≥ 768px — tablets: horizontal nav, two-col about, multi-col skills
+   ========================================================================== */
+@media (min-width: 768px) {
+  .section {
+    padding-block: var(--space-9);
+  }
+
+  /* ---- Desktop navigation: inline, no drawer, hide hamburger ---- */
+  .nav__toggle {
+    display: none;
+  }
+
+  .nav__menu {
+    position: static;
+    inset: auto;
+    flex-direction: row;
+    gap: var(--space-5);
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    /* reset drawer hidden state for desktop */
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav__menu .nav__link {
+    display: inline-block;
+    padding: var(--space-2) 0;
+    font-size: var(--fs-300);
+    border-radius: 0;
+  }
+
+  .nav__menu .nav__link:hover {
+    background: transparent;
+  }
+
+  /* restore the animated underline on desktop links */
+  .nav__menu .nav__link::after {
+    display: block;
+  }
+
+  /* ---- About: text + facts side by side ---- */
+  .about__grid {
+    grid-template-columns: 1.6fr 1fr;
+    align-items: start;
+    gap: var(--space-7);
+  }
+
+  /* ---- Skills: 2 columns ---- */
+  .skills__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section__title {
+    font-size: var(--fs-700);
+  }
+}
+
+/* ==========================================================================
+   ≥ 1024px — laptops: two-column hero, 3-col projects/skills
+   ========================================================================== */
+@media (min-width: 1024px) {
+  /* ---- Hero: content + photo side by side ---- */
+  .hero__inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-8);
+  }
+
+  .hero__content {
+    flex: 1 1 56%;
+  }
+
+  .hero__visual {
+    flex: 1 1 44%;
+  }
+
+  .hero__photo-frame {
+    width: 300px;
+  }
+
+  /* ---- Projects: 3 across ---- */
+  .projects__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* ---- Skills: 3 across ---- */
+  .skills__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* ---- Stack: roomier badges ---- */
+  .stack__grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}
+
+/* ==========================================================================
+   ≥ 1280px — large desktops: extra breathing room
+   ========================================================================== */
+@media (min-width: 1280px) {
+  .section {
+    padding-block: var(--space-10);
+  }
+
+  .hero__photo-frame {
+    width: 340px;
+  }
+}

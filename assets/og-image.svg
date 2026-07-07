@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0d12"/>
+      <stop offset="1" stop-color="#141926"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2bb0ee"/>
+      <stop offset="1" stop-color="#0076ba"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="320" fill="url(#accent)" opacity="0.12"/>
+  <text x="90" y="300" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="40" fill="#2bb0ee" font-weight="600">&lt;/&gt; Hi, my name is</text>
+  <text x="86" y="382" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#ffffff" font-weight="700">Pavlo Pryvalov</text>
+  <text x="90" y="450" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="50" fill="url(#accent)" font-weight="700">Senior iOS Engineer</text>
+  <text x="90" y="520" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="28" fill="#aab2c5">Swift · SwiftUI · UIKit · AVFoundation · SceneKit</text>
+</svg>

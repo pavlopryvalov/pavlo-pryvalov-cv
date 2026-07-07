@@ -1,0 +1,157 @@
+{
+  "booking": {
+    "url": "https://calendar.app.google/REPLACE_WITH_YOUR_LINK"
+  },
+  "stack": [
+    { "name": "Swift", "icon": "swift", "tag": "Swift" },
+    { "name": "SwiftUI", "icon": "swiftui", "tag": "SwiftUI" },
+    { "name": "UIKit", "icon": "uikit", "tag": "UIKit" },
+    { "name": "Core Animation", "icon": "coreanimation", "tag": "Core Animation" },
+    { "name": "Combine", "icon": "combine", "tag": "Combine" },
+    { "name": "AVFoundation", "icon": "avfoundation", "tag": "AVFoundation" },
+    { "name": "SceneKit", "icon": "scenekit", "tag": "SceneKit" },
+    { "name": "ARKit", "icon": "arkit", "tag": "ARKit" },
+    { "name": "Core Data", "icon": "coredata", "tag": "Core Data" },
+    { "name": "Lottie", "icon": "lottie", "tag": "Lottie" },
+    { "name": "MVVM+C", "icon": "mvvmc", "tag": "MVVM+C" },
+    { "name": "XCTest", "icon": "xctest", "tag": "XCTest" }
+  ],
+  "experience": [
+    {
+      "company": "Skelar — Liven",
+      "period": { "en": "Feb 2026 – Jul 2026", "uk": "Лют 2026 – Лип 2026" },
+      "role": { "en": "iOS Engineer", "uk": "iOS Engineer" },
+      "desc": {
+        "en": "Built the core user habit loop — a key retention mechanism — reducing early-period subscription churn and improving retention and ROI; this build became the control baseline for subsequent A/B tests. Introduced an automated AI-driven E2E test-authoring flow with XcodeBuildMCP and trained the team. Elevated UX with haptics, smooth animations and optimized data loading.",
+        "uk": "Створив core user habit loop — ключовий механізм утримання — що зменшив ранній subscription churn і покращив retention та ROI; ця версія стала контрольним baseline для подальших A/B-тестів. Запровадив автоматизований AI-driven flow написання E2E-тестів на XcodeBuildMCP і навчив команду. Підняв UX через haptics, плавні анімації та оптимізоване завантаження даних."
+      }
+    },
+    {
+      "company": "Smoozly Inc. — Liro",
+      "period": { "en": "Apr 2024 – Nov 2025", "uk": "Кві 2024 – Лис 2025" },
+      "role": { "en": "iOS Developer", "uk": "iOS Developer" },
+      "desc": {
+        "en": "AI video caption editor. Rewrote 70% of the app UI from UIKit to SwiftUI and built complex custom components. Extensive AVFoundation and video-rendering work; created new caption animations with Core Animation. Integrated AI agents (audio, video, text) powered by a custom backend API I designed with a spec-driven Cursor workflow.",
+        "uk": "AI-редактор відеосубтитрів. Переписав 70% UI застосунку з UIKit на SwiftUI і побудував складні кастомні компоненти. Багато роботи з AVFoundation і рендерингом відео; нові анімації субтитрів на Core Animation. Інтегрував AI-агентів (аудіо, відео, текст) на власному backend API, який спроєктував через spec-driven workflow у Cursor."
+      }
+    },
+    {
+      "company": "Freelance",
+      "period": { "en": "Jun 2023 – Dec 2024", "uk": "Чер 2023 – Гру 2024" },
+      "role": { "en": "iOS Developer", "uk": "iOS Developer" },
+      "desc": {
+        "en": "Developed 4 small apps and refactored two of them to SwiftUI. Built a personal Styles and UI system to speed up SwiftUI development.",
+        "uk": "Розробив 4 невеликі застосунки та переписав два з них на SwiftUI. Побудував власну систему Styles та UI-компонентів, щоб пришвидшити розробку на SwiftUI."
+      }
+    },
+    {
+      "company": "Trendformer (PIXIO, Hey Clay)",
+      "period": { "en": "Apr 2019 – Nov 2022", "uk": "Кві 2019 – Лис 2022" },
+      "role": { "en": "iOS Developer & UI/UX Designer", "uk": "iOS Developer та UI/UX дизайнер" },
+      "desc": {
+        "en": "Built app UIs in SwiftUI and an interactive in-app 3D voxel editor with SceneKit. Implemented MVVM+C with Combine, a full social feature set and GraphQL, and shipped part of the app as an App Clip. As designer, created an Atomic design system and designed 80% of the app in Figma, with vector animations in After Effects and Lottie.",
+        "uk": "Будував UI на SwiftUI та інтерактивний вбудований 3D-воксельний редактор на SceneKit. Реалізував MVVM+C на Combine, повний набір соціальних функцій і GraphQL, частину застосунку випустив як App Clip. Як дизайнер створив Atomic design system і спроєктував 80% застосунку у Figma, з векторними анімаціями в After Effects та Lottie."
+      }
+    },
+    {
+      "company": "Megasoft (Megabank, todobank)",
+      "period": { "en": "Dec 2019 – Aug 2020", "uk": "Гру 2019 – Сер 2020" },
+      "role": { "en": "iOS Developer", "uk": "iOS Developer" },
+      "desc": {
+        "en": "Mobile banking apps. Supported the legacy version, developed new functionality, gave design and guideline recommendations (no designer on the team) and collaborated closely with the backend team, including backend testing.",
+        "uk": "Застосунки мобільного банкінгу. Підтримував legacy-версію, розробляв новий функціонал, давав рекомендації щодо дизайну та guidelines (у команді не було дизайнера) і тісно співпрацював з backend-командою, включно з тестуванням бекенду."
+      }
+    },
+    {
+      "company": "Auxility",
+      "period": { "en": "Apr 2018 – May 2019", "uk": "Кві 2018 – Тра 2019" },
+      "role": { "en": "iOS Developer", "uk": "iOS Developer" },
+      "desc": {
+        "en": "Independently built 80% of the release version: a custom high-quality pharmacy map, a full e-commerce flow (product selection and recommendations, cart, discount system), authorization, user profile and analytics. Created design recommendations from Apple's iOS guidelines and actively shaped the UI.",
+        "uk": "Самостійно зробив 80% релізної версії: кастомна якісна карта аптек, повний e-commerce flow (підбір і рекомендації товарів, кошик, система знижок), авторизація, профіль і збір статистики. Підготував рекомендації з дизайну на основі Apple iOS guidelines і активно формував UI."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "Liven",
+      "tags": ["Swift", "SwiftUI", "Combine", "XCTest"],
+      "desc": {
+        "en": "International subscription wellbeing app (mood tracking, habit-building, AI companion “Livie”). I built the core habit loop that reduced early-period churn and improved retention/ROI, plus an AI-driven E2E testing flow.",
+        "uk": "Міжнародний підписковий wellbeing-застосунок (трекінг настрою, формування звичок, AI-компаньйон «Livie»). Я побудував core habit loop, що зменшив ранній churn і покращив retention/ROI, та AI-driven flow для E2E-тестування."
+      },
+      "links": { "appstore": "https://apps.apple.com/ua/app/liven-discover-yourself/id6450840109" }
+    },
+    {
+      "name": "Liro",
+      "tags": ["Swift", "SwiftUI", "UIKit", "AVFoundation", "Core Animation"],
+      "desc": {
+        "en": "AI-powered video caption editor. Migrated 70% of the UI from UIKit to SwiftUI, built custom caption animations, and powered the AI features with a custom backend API designed via a spec-driven Cursor workflow.",
+        "uk": "AI-редактор відеосубтитрів. Переніс 70% UI з UIKit на SwiftUI, зробив кастомні анімації субтитрів і живив AI-функції власним backend API, спроєктованим через spec-driven workflow у Cursor."
+      },
+      "links": { "appstore": "https://apps.apple.com/ua/app/liro-ai-video-caption-editor/id1550945170" }
+    },
+    {
+      "name": "PIXIO",
+      "tags": ["Swift", "SwiftUI", "SceneKit", "Combine", "MVVM+C"],
+      "desc": {
+        "en": "Social app centered on user-created 3D voxel art. Built an interactive in-app 3D voxel editor, the full social feature set, and an App Clip. Also owned 80% of the product's design (Atomic system in Figma).",
+        "uk": "Соціальний застосунок навколо створеного користувачами 3D-воксель-арту. Побудував інтерактивний вбудований 3D-воксельний редактор, повний набір соціальних функцій і App Clip. Також володів 80% дизайну продукту (Atomic-система у Figma)."
+      },
+      "links": { "appstore": "https://apps.apple.com/ua/app/pixio/id1251460891" }
+    },
+    {
+      "name": "todobank",
+      "tags": ["Swift", "UIKit"],
+      "desc": {
+        "en": "Mobile banking app. Supported the legacy version, developed new functionality, and worked closely with the backend team (including backend testing) on a team with no dedicated designer.",
+        "uk": "Застосунок мобільного банкінгу. Підтримував legacy-версію, розробляв новий функціонал і тісно працював з backend-командою (включно з тестуванням бекенду) у команді без окремого дизайнера."
+      },
+      "links": {}
+    }
+  ],
+  "skills": [
+    {
+      "title": { "en": "Languages", "uk": "Мови" },
+      "items": ["Swift", "Objective-C", "C / C++", "Metal", "Flutter"]
+    },
+    {
+      "title": { "en": "User Interface", "uk": "Інтерфейс" },
+      "items": ["SwiftUI", "UIKit", "Core Animation", "Lottie"]
+    },
+    {
+      "title": { "en": "Apple Frameworks", "uk": "Apple-фреймворки" },
+      "items": ["AVFoundation", "SceneKit", "ARKit", "Core Data", "Combine", "MapKit", "Core Haptics", "App Clip", "WebKit", "PassKit"]
+    },
+    {
+      "title": { "en": "Third-party", "uk": "Сторонні бібліотеки" },
+      "items": ["RevenueCat", "Superwall", "Firebase", "Amplitude", "Alamofire", "Apollo GraphQL", "Intercom", "Crashlytics"]
+    },
+    {
+      "title": { "en": "Architecture", "uk": "Архітектура" },
+      "items": ["MVVM+C", "Redux", "VIPER"]
+    },
+    {
+      "title": { "en": "Testing & AI tooling", "uk": "Тестування та AI" },
+      "items": ["XCTest", "E2E testing", "XcodeBuildMCP"]
+    },
+    {
+      "title": { "en": "Design", "uk": "Дизайн" },
+      "items": ["Figma", "Illustrator", "After Effects", "Lottie"]
+    },
+    {
+      "title": { "en": "AI instruments", "uk": "AI-інструменти" },
+      "items": ["Cursor", "Claude", "ChatGPT", "GitHub Copilot"]
+    },
+    {
+      "title": { "en": "Workflow & tools", "uk": "Процеси та інструменти" },
+      "items": ["Jira", "Confluence", "Gitflow", "Notion", "Postman", "Slack", "Reveal", "Loco"]
+    }
+  ],
+  "socials": [
+    { "label": "Email", "icon": "email", "url": "mailto:pavlo.pryvalov@gmail.com" },
+    { "label": "Phone", "icon": "phone", "url": "tel:+380733713194" },
+    { "label": "Telegram", "icon": "telegram", "url": "https://t.me/ppryvalov" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/pavlo-pryvalov-953293132" }
+  ]
+}

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta -->
+  <title data-i18n="meta.title">Pavlo Pryvalov — Senior iOS Engineer</title>
+  <meta name="description" data-i18n="meta.description" content="Senior iOS Engineer with 8 years building production apps in Swift, SwiftUI and UIKit. Design-minded engineering with an AI-augmented workflow." />
+  <meta name="author" content="Pavlo Pryvalov" />
+  <meta name="theme-color" content="#0b0d12" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pavlo Pryvalov — Senior iOS Engineer" />
+  <meta property="og:description" content="8 years building production iOS apps in Swift, SwiftUI and UIKit. Design-minded engineering with an AI-augmented workflow." />
+  <meta property="og:image" content="assets/og-image.svg" />
+  <meta property="og:url" content="https://your-site.netlify.app" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="uk_UA" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pavlo Pryvalov — Senior iOS Engineer" />
+  <meta name="twitter:description" content="8 years building production iOS apps in Swift, SwiftUI and UIKit. Design-minded engineering with an AI-augmented workflow." />
+  <meta name="twitter:image" content="assets/og-image.svg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg" />
+
+  <!-- Preconnect for optional CDN (GSAP) -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+
+  <!-- Document typefaces (Google Fonts): Jura for body, Alice for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alice&family=Jura:wght@300;400;500;600;700&display=swap" />
+
+  <!-- Styles (mobile-first, split) -->
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/responsive.css" />
+
+  <!-- Theme & lang applied before paint to avoid FOUC -->
+  <script src="scripts/boot.js"></script>
+</head>
+
+<body>
+  <!-- Skip link for a11y -->
+  <a href="#main" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="Home">
+        <span class="brand__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand__name" data-i18n="brand.name">Pavlo Pryvalov</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a class="nav__link" href="#about" data-i18n="nav.about">About</a></li>
+          <li><a class="nav__link" href="#stack" data-i18n="nav.stack">Stack</a></li>
+          <li><a class="nav__link" href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a class="nav__link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="nav__link" href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a class="nav__link" href="#book" data-i18n="nav.book">Book</a></li>
+          <li><a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Persistent booking CTA (max-reach conversion entry point) -->
+        <a
+          class="btn btn--primary btn--sm header__book"
+          data-book-cta
+          data-book-source="header"
+          href="#book"
+          target="_blank"
+          rel="noopener"
+          data-i18n="book.cta_short"
+        >Book a meet</a>
+        <!-- Language toggle -->
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-switch__btn" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang-switch__btn" data-lang="uk" aria-pressed="false">UA</button>
+        </div>
+        <!-- Theme toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" data-i18n-aria="a11y.theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17a5 5 0 100-10 5 5 0 000 10zM12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero section" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow" data-i18n="hero.eyebrow">Hi, my name is</p>
+          <h1 class="hero__name" data-i18n="hero.name">Pavlo Pryvalov</h1>
+          <h2 class="hero__role" data-i18n="hero.role">Senior iOS Engineer</h2>
+          <p class="hero__tagline" data-i18n="hero.tagline">I bridge design and engineering — turning complex Figma prototypes into polished, animation-rich iOS apps.</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary" data-i18n="hero.cta_contact">Get in touch</a>
+            <a href="assets/cv-placeholder.pdf" class="btn btn--ghost" download data-i18n="hero.cta_cv">Download CV</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <!-- Photo slot — replace assets/photo.svg with your real headshot
+               (e.g. assets/photo.jpg) and update the src below. -->
+          <figure class="hero__photo-frame">
+            <img
+              class="hero__photo"
+              src="assets/photo.svg"
+              alt="Pavlo Pryvalov — Senior iOS Engineer"
+              width="320"
+              height="400"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span class="hero__scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">01</span>
+          <h2 class="section__title" data-i18n="about.title">About me</h2>
+        </header>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p data-i18n="about.p1">Placeholder paragraph one about who I am as an iOS developer.</p>
+            <p data-i18n="about.p2">Placeholder paragraph two about my focus, values and what I enjoy building.</p>
+          </div>
+          <aside class="about__facts reveal">
+            <dl class="facts">
+              <div class="facts__item">
+                <dt data-i18n="about.fact1_label">Experience</dt>
+                <dd data-i18n="about.fact1_value">5+ years</dd>
+              </div>
+              <div class="facts__item">
+                <dt data-i18n="about.fact2_label">Location</dt>
+                <dd data-i18n="about.fact2_value">Kyiv, Ukraine</dd>
+              </div>
+              <div class="facts__item">
+                <dt data-i18n="about.fact3_label">Apps shipped</dt>
+                <dd data-i18n="about.fact3_value">12+</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TECH STACK ============ -->
+    <section class="stack section" id="stack">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">02</span>
+          <h2 class="section__title" data-i18n="stack.title">Tech stack</h2>
+          <p class="section__subtitle" data-i18n="stack.subtitle">Tools and frameworks I work with daily.</p>
+        </header>
+        <!-- Rendered from data/cv.json by scripts/render.js -->
+        <ul class="stack__grid" id="stack-grid" aria-label="Technologies"></ul>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">03</span>
+          <h2 class="section__title" data-i18n="experience.title">Experience</h2>
+        </header>
+        <!-- Rendered from data/cv.json -->
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">04</span>
+          <h2 class="section__title" data-i18n="projects.title">Projects</h2>
+        </header>
+        <!-- Filter buttons rendered from unique tags by render.js; "all" is the default -->
+        <div class="projects__filters" id="project-filters" role="group" aria-label="Filter projects by technology">
+          <button class="chip chip--active" data-filter="all" data-i18n="projects.filter_all">All</button>
+        </div>
+        <!-- Rendered from data/cv.json -->
+        <div class="projects__grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ BOOK A MEET (primary conversion block) ============ -->
+    <section class="book section" id="book" aria-labelledby="book-title">
+      <div class="container">
+        <div class="book__card reveal">
+          <span class="section__index">05</span>
+          <h2 class="section__title book__title" id="book-title" data-i18n="book.title">Book a meet</h2>
+          <p class="book__subtitle" data-i18n="book.subtitle">Have an opportunity or a project to discuss? Grab a slot that works for you.</p>
+          <a
+            class="btn btn--primary btn--lg book__cta"
+            data-book-cta
+            data-book-source="section"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            data-i18n="book.cta"
+          >Book a meet</a>
+          <p class="book__note" data-i18n="book.note">15–30 min · Google Meet · pick any open slot</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">06</span>
+          <h2 class="section__title" data-i18n="skills.title">Skills</h2>
+        </header>
+        <!-- Rendered from data/cv.json -->
+        <div class="skills__grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <div class="container contact__inner reveal">
+        <span class="section__index">07</span>
+        <h2 class="section__title" data-i18n="contact.title">Let's work together</h2>
+        <p class="contact__subtitle" data-i18n="contact.subtitle">Have a project or a role in mind? I'd love to hear about it.</p>
+        <a href="mailto:pavlo.pryvalov@gmail.com" class="btn btn--primary" data-i18n="contact.cta">Say hello</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        <span data-i18n="footer.rights">© 2026 Pavlo Pryvalov. All rights reserved.</span>
+      </p>
+      <ul class="socials" id="socials" aria-label="Social links">
+        <!-- Rendered from data/cv.json -->
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Optional GSAP via CDN (loaded non-blocking; JS degrades gracefully if absent) -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- App (ES module) -->
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

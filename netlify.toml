@@ -1,0 +1,67 @@
+# Netlify configuration for a no-build static site.
+# The site is served directly from the repo root — there is no build step.
+
+[build]
+  # No build command: the repo root IS the deployable site.
+  command = ""
+  # Publish the repo root as-is.
+  publish = "."
+
+# --------------------------------------------------------------------------
+# Security headers — applied to every response.
+# --------------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Prevent MIME-type sniffing.
+    X-Content-Type-Options = "nosniff"
+    # Limit how much referrer info leaks to other origins.
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    # Disallow framing by other origins (clickjacking protection).
+    X-Frame-Options = "SAMEORIGIN"
+    # Lock down powerful browser features this site does not use.
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+
+# --------------------------------------------------------------------------
+# HTML — short cache so content/i18n updates go live quickly after deploy.
+# --------------------------------------------------------------------------
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# Root path (index.html) — same short cache as other HTML.
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# --------------------------------------------------------------------------
+# Static assets — longer cache. Filenames are not content-hashed, so we use a
+# moderate max-age (1 day) rather than an immutable year-long cache.
+# --------------------------------------------------------------------------
+[[headers]]
+  for = "/styles/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/scripts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# i18n and data JSON — short cache so CV content edits go live quickly.
+[[headers]]
+  for = "/i18n/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
